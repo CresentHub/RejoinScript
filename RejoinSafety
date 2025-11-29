@@ -1,0 +1,14 @@
+-- Simple Rejoin Script, Made By Cresent Hub
+local TeleportService = game:GetService("TeleportService")
+local placeId = game.PlaceId
+local jobId = game.JobId
+
+local success, err = pcall(function()
+    TeleportService:TeleportToPlaceInstance(placeId, jobId)
+end)
+
+if not success then
+    warn("Rejoin failed" .. tostring(err))
+end
+
+print("Safe Rejoin Script No Crash!")
